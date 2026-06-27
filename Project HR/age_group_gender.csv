@@ -1,0 +1,16 @@
+age_group,gender,count
+18-24,Female,291
+18-24,Male,290
+18-24,Non-Conforming,14
+25-34,Female,2297
+25-34,Male,2497
+25-34,Non-Conforming,127
+35-44,Female,2292
+35-44,Male,2654
+35-44,Non-Conforming,145
+45-54,Female,2246
+45-54,Male,2458
+45-54,Non-Conforming,140
+55-64,Female,964
+55-64,Male,1012
+55-64,Non-Conforming,55
