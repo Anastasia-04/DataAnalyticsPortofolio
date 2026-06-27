@@ -6,6 +6,15 @@ This repository contains projects focused on SQL data analysis and interactive P
 
 ## Projects
 
+🚚 Project Supply Chain Analysis
+
+- SQL (MySQL): Database Creation, Data Cleaning, KPI Analysis, Inventory Analysis, Sales & Revenue Analysis, Supplier Performance, Manufacturing Performance, Logistics Analysis, Quality Control Analysis, Transportation Analysis, Power BI Dashboard, Executive Dashboard, Inventory & Operations, Quality & Logistics
+- Power BI Dashboard
+  
+📁 Folder: Project Supply Chain Analysis
+
+---
+
 🏥 Hospital ER Analysis
 - SQL (MySQL)
 - Power BI Dashboard
