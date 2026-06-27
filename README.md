@@ -4,7 +4,7 @@ Welcome to my SQL and Power BI portfolio.
 
 This repository contains projects focused on SQL data analysis and interactive Power BI dashboards.
 
-Projects
+## Projects
 
 🏥 Hospital ER Analysis
 - SQL (MySQL)
