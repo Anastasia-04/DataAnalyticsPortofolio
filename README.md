@@ -12,7 +12,7 @@ Machine Learning and Power BI project focused on monitoring an industrial chemic
 - Interactive Power BI Dashboard 
 
 📁 Folder: Chemical Process Monitoring
-Dataset: https://www.kaggle.com/datasets/rohit8527kmr7518/chemical-process-monitoring-time-series-dataset
+Dataset: https://www.kaggle.com/datasets/rohit8527kmr7518/chemical-process-monitoring-time-series-dataset .
 The original dataset is not included in this folder due to file size limitations. Download from Kaggle and place the CSV file inside the folder before running the python code. 
   
 ---
