@@ -1,8 +1,6 @@
-# SQL and Power BI Portfolio
+# Data Analytics Portofolio
 
-Welcome to my SQL and Power BI portfolio.
-
-This repository contains projects focused on SQL data analysis and interactive Power BI dashboards.
+This repository contains projects focused on Python and SQL data analysis and interactive Power BI dashboards.
 
 ## Projects
 
