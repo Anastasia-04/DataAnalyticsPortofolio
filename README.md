@@ -8,27 +8,8 @@ This repository contains projects focused on Python and SQL data analysis and in
 
 Machine Learning and Power BI project focused on monitoring an industrial chemical process and predicting fault categories using sensor data.
 
-### Technologies
-- Python
-- Scikit-learn
-- Pandas
-- NumPy
-- Matplotlib
-- Power BI
-
-### Project Highlights
-- Data cleaning and preprocessing
-- Exploratory Data Analysis (EDA)
-- Random Forest classification model
-- Feature importance analysis
-- Interactive Power BI dashboard
-- Process monitoring and performance analysis
-
-### Dashboard
-Interactive Power BI dashboard including:
-- Executive Overview
-- Process Monitoring
-- Machine Learning Insights
+-Python: Scikit-learn, Pandas, NumPy, Matplotlib, Data Cleaning & Preprocessing, Exploratory Data Analysis (EDA), Machine Learning Classification, Random Forest Model, Feature Importance Analysis, Process Monitoring, Performance Analysis
+-Interactive Power BI Dashboard
 
 📁 Folder: Chemical Process Monitoring
 Dataset: https://www.kaggle.com/datasets/rohit8527kmr7518/chemical-process-monitoring-time-series-dataset
